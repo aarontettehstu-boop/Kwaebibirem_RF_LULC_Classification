@@ -7,9 +7,9 @@ How to Run the Google Earth Engine (GEE) Scripts:
 Follow these steps to run the Land Use/Land Cover (LULC) classification scripts for 2016, 2020, and 2025.
 Click the relevant link below. It will open the corresponding script directly in the Google Earth Engine Code Editor.
 
-1.	Script for 2016: https://code.earthengine.google.com/fdd0cc3ec0b08258cc449ddefc31e2d6
-2.	Script for 2020: https://code.earthengine.google.com/7c5a591b44fa5a4617a0d9e0c832067e
-3.	Script for 2025: https://code.earthengine.google.com/b0128e06868b0fa7ee1c2f9803e54578
+1.	Script for 2016: https://code.earthengine.google.com/15d8bee82219af86972cbfe6c6ca909a
+2.	Script for 2020: https://code.earthengine.google.com/95a2d9e612b91ed38d4799685a80604d
+3.	Script for 2025: https://code.earthengine.google.com/d5bbbb6e17db686cab5b5cfe6a9e9a7e
 
 4.	Run the script. In the GEE Code Editor, click the Run button to execute the classification.
 5.	View the results. Once processing is complete, inspect the generated LULC classification outputs in the map display and other output panels, as applicable.
